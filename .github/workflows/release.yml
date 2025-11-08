@@ -3,7 +3,10 @@ name: Create Release
 on:
   push:
     tags:
-      - 'v*.*.*'   # Спрацьовує на теги формату v1.0.0, v2.3.1 тощо
+      - 'v*.*.*'
+
+permissions:
+  contents: write   # <-- Додаємо права для створення релізів
 
 jobs:
   release:
